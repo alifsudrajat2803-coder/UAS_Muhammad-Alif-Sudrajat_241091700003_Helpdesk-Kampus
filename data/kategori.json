@@ -1,0 +1,8 @@
+[
+  {"id":"fasilitas","nama":"Fasilitas & Sarana","ikon":"🏫","deskripsi":"Kerusakan atau kekurangan sarana kampus.","contoh":"AC kelas mati, proyektor rusak, toilet kotor, kursi patah.","respon":"2 hari kerja"},
+  {"id":"akademik","nama":"Akademik","ikon":"📚","deskripsi":"Masalah perkuliahan, nilai, dan jadwal.","contoh":"Nilai belum keluar, jadwal bentrok, KRS bermasalah.","respon":"3 hari kerja"},
+  {"id":"keuangan","nama":"Keuangan","ikon":"💳","deskripsi":"Pembayaran kuliah dan administrasi biaya.","contoh":"Pembayaran belum terverifikasi, salah nominal tagihan.","respon":"3 hari kerja"},
+  {"id":"it","nama":"Layanan Online & IT","ikon":"💻","deskripsi":"Gangguan sistem informasi, Wi-Fi, dan akun.","contoh":"Tidak bisa login portal, Wi-Fi lambat, e-learning error.","respon":"1 hari kerja"},
+  {"id":"keamanan","nama":"Keamanan & Ketertiban","ikon":"🛡️","deskripsi":"Keamanan lingkungan dan perilaku tidak pantas.","contoh":"Kehilangan di parkiran, area gelap, gangguan ketertiban.","respon":"1 hari kerja"},
+  {"id":"lainnya","nama":"Lainnya","ikon":"💬","deskripsi":"Keluhan yang tidak masuk kategori lain.","contoh":"Layanan perpustakaan, kantin, atau kegiatan kampus.","respon":"5 hari kerja"}
+]

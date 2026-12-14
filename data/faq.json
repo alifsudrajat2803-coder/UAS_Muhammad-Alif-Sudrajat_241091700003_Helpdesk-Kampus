@@ -1,0 +1,7 @@
+[
+  {"tanya":"Siapa yang boleh mengirim pengaduan?","jawab":"Seluruh mahasiswa aktif. Isi NIM dan data kontak dengan benar agar tim dapat menghubungi Anda."},
+  {"tanya":"Berapa lama pengaduan diproses?","jawab":"Waktu respons berbeda tiap kategori, antara 1 sampai 5 hari kerja. Lihat estimasinya pada kartu kategori."},
+  {"tanya":"Apa arti status Menunggu, Diproses, dan Selesai?","jawab":"Menunggu berarti laporan baru masuk, Diproses berarti sedang ditangani petugas, Selesai berarti sudah ditindaklanjuti."},
+  {"tanya":"Bagaimana cara menghapus laporan?","jawab":"Klik tombol Hapus pada baris laporan di tabel, lalu konfirmasi. Data hanya terhapus dari browser ini."},
+  {"tanya":"Apakah data saya tersimpan di server?","jawab":"Tidak. Website ini adalah simulasi, data disimpan di localStorage browser Anda."}
+]

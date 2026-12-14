@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Helpdesk Kampus - Pengaduan Mahasiswa</title>
+<meta name="description" content="Website pengaduan dan helpdesk kampus: pilih kategori masalah, kirim laporan, dan pantau status laporan.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container bar">
+    <a class="brand" href="#beranda">Helpdesk<span>Kampus</span></a>
+    <button id="menuToggle" class="menu-toggle" aria-label="Buka menu navigasi">☰</button>
+    <nav id="mainNav" aria-label="Navigasi utama">
+      <ul>
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#kategori">Kategori</a></li>
+        <li><a href="#faq">Bantuan</a></li>
+        <li><a href="#form">Buat Pengaduan</a></li>
+        <li><a href="#laporan">Daftar Laporan</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="beranda" class="hero">
+    <div class="container">
+      <div>
+        <h1>Ada masalah di kampus? Laporkan di sini.</h1>
+        <p class="lead">Helpdesk Kampus membantu mahasiswa menyampaikan keluhan tentang fasilitas, akademik, keuangan, dan layanan IT. Pilih kategori, isi formulir, lalu pantau status laporan Anda.</p>
+        <p class="actions"><a class="btn alt" href="#form">Buat pengaduan</a> <a class="btn ghost" href="#laporan">Lihat laporan masuk</a></p>
+      </div>
+      <aside class="tiket" aria-label="Ringkasan laporan">
+        <img src="images/hero.svg" alt="Ikon headset helpdesk">
+        <h2>Ringkasan laporan</h2>
+        <div class="stats">
+          <div><b id="statTotal">0</b><small>Total</small></div>
+          <div><b id="statMenunggu">0</b><small>Menunggu</small></div>
+          <div><b id="statProses">0</b><small>Diproses</small></div>
+          <div><b id="statSelesai">0</b><small>Selesai</small></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="kategori">
+    <div class="container">
+      <h2>Kategori masalah</h2>
+      <p class="lead">Klik kartu untuk melihat contoh masalah, lalu pilih "Laporkan" untuk mengisi formulir otomatis.</p>
+      <div id="pesanKategori" class="info" role="status">Memuat kategori...</div>
+      <div id="daftarKategori" class="grid"></div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <h2>Pertanyaan yang sering diajukan</h2>
+      <div id="pesanFaq" class="info" role="status">Memuat bantuan...</div>
+      <div id="daftarFaq"></div>
+    </div>
+  </section>
+
+  <section id="form">
+    <div class="container">
+      <h2>Buat pengaduan</h2>
+      <p class="lead">Kolom bertanda <span class="req">*</span> wajib diisi.</p>
+      <form id="formPengaduan" novalidate>
+        <div class="cols">
+          <div class="field"><label for="nama">Nama lengkap <span class="req">*</span></label>
+            <input type="text" id="nama" name="nama" autocomplete="name" placeholder="Contoh: Budi Santoso"><p class="error" id="err-nama"></p></div>
+          <div class="field"><label for="nim">NIM <span class="req">*</span></label>
+            <input type="text" id="nim" name="nim" inputmode="numeric" placeholder="8-12 digit angka"><p class="error" id="err-nim"></p></div>
+          <div class="field"><label for="email">Email <span class="req">*</span></label>
+            <input type="email" id="email" name="email" autocomplete="email" placeholder="nama@email.com"><p class="error" id="err-email"></p></div>
+          <div class="field"><label for="telepon">Nomor telepon <span class="req">*</span></label>
+            <input type="tel" id="telepon" name="telepon" autocomplete="tel" placeholder="08123456789"><p class="error" id="err-telepon"></p></div>
+          <div class="field"><label for="kategori-form">Kategori masalah <span class="req">*</span></label>
+            <select id="kategori-form" name="kategori"><option value="">-- Pilih kategori --</option></select><p class="error" id="err-kategori"></p></div>
+          <div class="field"><label for="tanggal">Tanggal kejadian <span class="req">*</span></label>
+            <input type="date" id="tanggal" name="tanggal"><p class="error" id="err-tanggal"></p></div>
+          <div class="field full"><fieldset><legend>Prioritas <span class="req">*</span></legend>
+            <div class="radios">
+              <label><input type="radio" name="prioritas" value="Rendah"> Rendah</label>
+              <label><input type="radio" name="prioritas" value="Sedang"> Sedang</label>
+              <label><input type="radio" name="prioritas" value="Tinggi"> Tinggi</label>
+            </div></fieldset><p class="error" id="err-prioritas"></p></div>
+          <div class="field full"><label for="judul">Judul laporan <span class="req">*</span></label>
+            <input type="text" id="judul" name="judul" maxlength="80" placeholder="Ringkasan singkat masalah"><p class="error" id="err-judul"></p></div>
+          <div class="field full"><label for="deskripsi">Deskripsi masalah <span class="req">*</span></label>
+            <textarea id="deskripsi" name="deskripsi" rows="5" maxlength="500" placeholder="Jelaskan lokasi, waktu, dan kondisi masalah (minimal 20 karakter)"></textarea>
+            <div class="counter" id="hitungKarakter">0/500 karakter</div><p class="error" id="err-deskripsi"></p></div>
+        </div>
+        <div class="actions"><button type="submit" class="btn">Kirim pengaduan</button><button type="reset" class="btn ghost" id="btnReset">Kosongkan formulir</button></div>
+      </form>
+    </div>
+  </section>
+
+  <section id="laporan">
+    <div class="container">
+      <h2>Daftar laporan masuk</h2>
+      <p class="lead">Klik tombol status untuk mengubah tahap penanganan. Gunakan pencarian untuk menyaring laporan.</p>
+      <div class="tools">
+        <input type="text" id="cari" placeholder="Cari nama, NIM, atau judul..." aria-label="Cari laporan">
+        <select id="filterKategori" aria-label="Filter kategori"><option value="">Semua kategori</option></select>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Tiket</th><th>Pelapor</th><th>Kategori</th><th>Laporan</th><th>Prioritas</th><th>Status</th><th>Aksi</th></tr></thead>
+          <tbody id="tabelLaporan"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="kontak">
+  <div class="container">
+    <h2 style="color:#fff">Kontak helpdesk</h2>
+    <p>Universitas Pamulang Kampus Serang<br>Jl. Raya Serang-Jakarta, Kalodran, Walantaka, Serang, Banten<br>Email: <a href="mailto:helpdesk@kampus.example">helpdesk@kampus.example</a> | Jam layanan: Senin-Jumat, 08.00-16.00 WIB</p>
+    <p><small>Website simulasi untuk UAS Pemrograman Web 1. Data disimpan di browser Anda.</small></p>
+  </div>
+</footer>
+
+<div id="notif" role="status" aria-live="polite"></div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/main.js"></script>
+<script src="js/jquery-features.js"></script>
+</body>
+</html>
