@@ -1,8 +1,8 @@
 # Helpdesk Kampus - Website Pengaduan dan Helpdesk Kampus
 
 ## Identitas
-- **Nama**: (isi nama lengkap)
-- **NIM**: (isi NIM)
+- **Nama**: (Alif Sudrajat)
+- **NIM**: (240191700003)
 - **Nomor absensi**: 14
 - **Tema proyek**: Website Pengaduan dan Helpdesk Kampus
 - **Mata kuliah**: Pemrograman Web 1 - UAS Semester Ganjil 2026/2027, Universitas Pamulang Kampus Serang
