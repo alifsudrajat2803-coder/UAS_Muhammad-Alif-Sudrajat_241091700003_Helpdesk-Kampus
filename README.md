@@ -41,8 +41,8 @@ AJAX tidak berjalan jika `index.html` dibuka langsung (`file://`). Gunakan salah
 3. GitHub Pages: Settings > Pages > Deploy from branch `main` / root.
 
 ## Tautan
-- Website: (isi tautan GitHub Pages)
-- Video tutorial: (isi tautan video)
+- Website: (https://alifsudrajat2803-coder.github.io/UAS_Muhammad-Alif-Sudrajat_241091700003_Helpdesk-Kampus/)
+- Video tutorial: (https://drive.google.com/file/d/1A_dQ-QgzIeuj6uXfNF43kM2cUvhnCpsk/view?usp=sharing)
 
 ## Screenshot
 (Tambahkan screenshot tampilan desktop dan smartphone di folder `images/` lalu tautkan di sini.)
